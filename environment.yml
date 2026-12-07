@@ -1,0 +1,13 @@
+name: woundmodel
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy>=1.26
+  - scipy>=1.11
+  - pandas>=2.0
+  - matplotlib>=3.8
+  - pytest
+  - ipykernel
+  - pip
+  - pip:
+      - -e .

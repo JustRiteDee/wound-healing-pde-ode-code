@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Hybrid PDE-ODE model of diabetic wound healing under topical Chromolaena odorata extract: code and data"
+version: 1.1.0
+date-released: 2026-12-07
+license: MIT
+authors:
+  - family-names: Daramola
+    given-names: Deborah
+  - family-names: Ephraim
+    given-names: Emmanuel Dominic
+  - family-names: Ogedegbe
+    given-names: Perpetual O.
+  - family-names: Adebayo
+    given-names: Khadijat O.
+  - family-names: Oladipo
+    given-names: Gideon Oludare
+  - family-names: Adoghe
+    given-names: Olumhense B.
+  - family-names: Jimoh
+    given-names: Sule Adekunle
+  - family-names: Sojobi
+    given-names: Jesubori W.
+  - family-names: Abodunrin
+    given-names: Oluwatosin David
+  - family-names: Oyejide
+    given-names: Ayodele James
+preferred-citation:
+  type: article
+  title: "A Hybrid Partial Differential Equation-Ordinary Differential Equation (PDE-ODE) Model of Diabetic Wound Healing under Topical Chromolaena odorata Extract"
+  authors:
+    - family-names: Daramola
+      given-names: Deborah
+    - family-names: Ephraim
+      given-names: Emmanuel Dominic
+  journal: "Mathematical Biosciences (submitted)"
+  year: 2026
